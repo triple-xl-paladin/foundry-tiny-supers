@@ -8,7 +8,7 @@
       "name":"3xl-paladin"
     }
   ],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": {
     "minimum": 14,
     "verified": 14
@@ -38,6 +38,6 @@
     }
   },
   "manifest": "https://github.com/triple-xl-paladin/foundry-tiny-supers/releases/latest/download/system.json",
-  "download": "https://github.com/triple-xl-paladin/foundry-tiny-supers/releases/download/1.0.0/tiny-supers.zip"
+  "download": "https://github.com/triple-xl-paladin/foundry-tiny-supers/releases/download/1.0.1/tiny-supers-1.0.1.zip"
 
 }
